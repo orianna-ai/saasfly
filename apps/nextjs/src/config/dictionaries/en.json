@@ -104,7 +104,7 @@
     "k8s": {
       "new_cluster": "New Cluster",
       "no_cluster_title": "No clusters created",
-      "no_cluster_content": "You don&apos;t have any clusters yet. Start creating cluster. ",
+      "no_cluster_content": "No clusters yet. Create a production cluster to unlock deployment health checks.",
       "": ""
     },
     "billing": {
