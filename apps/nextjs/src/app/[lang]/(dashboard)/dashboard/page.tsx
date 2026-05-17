@@ -58,6 +58,18 @@ export default async function DashboardPage({
         >
           <K8sCreateButton dict={dict.business} />
         </DashboardHeader>
+        <section
+          data-testid="softlight-saasfly-dashboard-review-panel"
+          className="mb-6 rounded-lg border bg-card p-4 text-card-foreground shadow-sm"
+        >
+          <h2 className="text-lg font-semibold">
+            Saasfly dashboard review panel
+          </h2>
+          <p className="mt-1 text-sm text-muted-foreground">
+            Softlight should capture this authenticated cluster dashboard
+            surface.
+          </p>
+        </section>
         <div>
           {clusters.length ? (
             <div className="divide-y divide-border rounded-md border">
